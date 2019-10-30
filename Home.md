@@ -9,5 +9,5 @@ O interpretador reconhece comandos simples em uma única linha; ignora espaços 
 
 # Comandos permitodos
 
-Os comandos permitidos são: [CT](https://github.com/vccolombo/nossoQL/wiki/Comando-CT), RT, AT, LT, BR (N ou U), AR, RR, CI (A ou H), RI, GI, IR, EB.
+Os comandos permitidos são: [CT](https://github.com/vccolombo/nossoQL/wiki/Comando-CT), [RT](https://github.com/vccolombo/nossoQL/wiki/Comando-RT), [AT](https://github.com/vccolombo/nossoQL/wiki/Comando-AT), [LT](https://github.com/vccolombo/nossoQL/wiki/Comando-LT), [BR (N ou U)](https://github.com/vccolombo/nossoQL/wiki/Comando-BR), [AR](https://github.com/vccolombo/nossoQL/wiki/Comando-AR), [RR](https://github.com/vccolombo/nossoQL/wiki/Comando-RR), [CI (A ou H)](https://github.com/vccolombo/nossoQL/wiki/Comando-CI), [RI](https://github.com/vccolombo/nossoQL/wiki/Comando-RI), [GI](https://github.com/vccolombo/nossoQL/wiki/Comando-GI), [IR](https://github.com/vccolombo/nossoQL/wiki/Comando-IR), [EB](https://github.com/vccolombo/nossoQL/wiki/Comando-EB).
 Estes comandos são explicados com detalhes em suas respectivas páginas.
