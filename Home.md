@@ -9,5 +9,5 @@ O interpretador reconhece comandos simples em uma única linha; ignora espaços 
 
 # Comandos permitodos
 
-Os comandos permitidos são: CT, RT, AT, LT, BR (N ou U), AR, RR, CI (A ou H), RI, GI, IR, EB.
+Os comandos permitidos são: [CT](https://github.com/vccolombo/nossoQL/wiki/Comando-CT), RT, AT, LT, BR (N ou U), AR, RR, CI (A ou H), RI, GI, IR, EB.
 Estes comandos são explicados com detalhes em suas respectivas páginas.
