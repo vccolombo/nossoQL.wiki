@@ -2,4 +2,9 @@ O comando CT é utilizado para criação de tabela. Ao utilizar este comando é 
 
 # Formato
 
+O formato para criação da tabela é a seguinte:
+
 > CT tabela campos
+
+tabela = nome da tabela a ser criada<br>
+campos = lista de especificações dos campos que será composto o arquivo
