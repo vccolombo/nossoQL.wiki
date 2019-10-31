@@ -1,4 +1,4 @@
-O comando AT é utilizado listar os metadados de uma tabela, como arquivos, campos e índices existentes.
+O comando AT é utilizado para listar os metadados de uma tabela, como arquivos, campos e índices existentes.
 
 # Formato
 
