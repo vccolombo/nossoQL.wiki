@@ -6,4 +6,4 @@ O formato para exibição dos registros retornados pela última busca é a segui
 
 > AR tabela
 
-tabela = nome da tabela a ser criada<br>
+tabela = nome da tabela que será exibidos os valores dos registros exibidos na última busca<br>
