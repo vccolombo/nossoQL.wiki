@@ -6,5 +6,5 @@ O formato para criação da tabela é a seguinte:
 
 > IR tabela registro
 
-tabela = nome da tabela a ser criada<br>
+tabela = nome da tabela em que os registros serão inseridos<br>
 registro = dados a serem inseridos no banco de dados
