@@ -1,6 +1,6 @@
 O comando IR é utilizado para inserção de registros no arquivo correspondente a tabela.
 
-# Formato
+## Formato IR
 
 O formato para criação da tabela é a seguinte:
 
