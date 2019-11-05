@@ -9,7 +9,7 @@ O formato para busca de todos os registros é a seguinte:
 
 > BR N tabela busca
 
-tabela = nome da tabela que será feita a busca
+tabela = nome da tabela que será feita a busca<br>
 busca = critério que será buscado na tabela 
 
 ## BR U
@@ -22,5 +22,5 @@ O formato para buscar o primeiro registro é a seguinte:
 
 > BR U tabela busca
 
-tabela = nome da tabela que será feita a busca
+tabela = nome da tabela que será feita a busca<br>
 busca = critério que será buscado na tabela
