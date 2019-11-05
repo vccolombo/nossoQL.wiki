@@ -6,4 +6,4 @@ O formato para criação da tabela é a seguinte:
 
 > AT tabela
 
-tabela = nome da tabela a ser removida
+tabela = nome da tabela a ser listada
