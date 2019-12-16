@@ -5,3 +5,12 @@ O comando EB é utilizado para finalizar a interpretação e encerrar a execuç�
 O formato encerrar a execução do programa é a seguinte:
 
 > EB
+
+## Código
+
+```c++
+else if (palavra_chave == "EB") {
+    cout << "Finalizando a execução... Tenha um ótimo dia." << '\n';
+    return FINISH_PROGRAM;
+}
+```
