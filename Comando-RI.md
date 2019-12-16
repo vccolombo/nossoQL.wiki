@@ -10,7 +10,7 @@ tabela = nome da tabela que será removidos o índice relativo à chave<br>
 chave = chave do índice a ser removido
 
 ## Código
-
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 else if (palavra_chave == "RI") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
