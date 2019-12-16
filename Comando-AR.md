@@ -9,7 +9,7 @@ O formato para exibição dos registros retornados pela última busca é a segui
 tabela = nome da tabela que será exibidos os valores dos registros exibidos na última busca<br>
 
 ## Código
-
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 else if (palavra_chave == "AR") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
