@@ -20,5 +20,5 @@ if (palavra_chave == "CT") {
     }
     else
       cout << "Campos Invalidos, tente novamente!" << endl;
-  }
+}
 ```
