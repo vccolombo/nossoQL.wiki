@@ -26,7 +26,7 @@ tabela = nome da tabela que será feita a busca<br>
 busca = critério que será buscado na tabela
 
 ## Código
-
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 else if (palavra_chave == "BR") {
     string modifier = comando.retornaPalavraDeInput(input, ' ');
