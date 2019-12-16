@@ -8,3 +8,17 @@ O formato gerar o índice de tabela referente à chave é a seguinte:
 
 tabela = nome da tabela que será gerada o índice relativo à chave<br>
 chave = chave do índice a ser gerado
+
+## Código
+
+```c++
+else if (palavra_chave == "GI") {
+    string tabela = comando.retornaPalavraDeInput(input, ' ');
+    string chave = comando.retornaPalavraDeInput(input, ' ');
+    if (tabela.length() > 0 && chave.length() > 0) {
+      comando.geraNovoIndiceDeTabelaChave(tabela, chave);
+    } else {
+      cout << "Erro: entrada incompleta." << "\n";
+    }
+}
+```
