@@ -7,3 +7,16 @@ O formato para exibição dos registros retornados pela última busca é a segui
 > AR tabela
 
 tabela = nome da tabela que será exibidos os valores dos registros exibidos na última busca<br>
+
+## Código
+
+```c++
+else if (palavra_chave == "AR") {
+    string tabela = comando.retornaPalavraDeInput(input, ' ');
+    if (tabela.length() > 0) {
+      comando.apresentarRegistrosUltimaBusca(tabela);
+    } else {
+      cout << "Erro: entrada incompleta." << "\n";
+    }
+}
+```
