@@ -9,7 +9,7 @@ O formato para criação da tabela é a seguinte:
 tabela = nome da tabela a ser removida
 
 ## Código
-A chamada do comando é dado pelo seguinte código:
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 else if (palavra_chave == "RT") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
