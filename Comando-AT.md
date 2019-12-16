@@ -9,7 +9,7 @@ O formato para criação da tabela é a seguinte:
 tabela = nome da tabela que será exibida os metadados
 
 ## Código
-A inicialização do comando é dado pelo seguinte código:
+A inicialização do comando é dada pelo seguinte código:
 ```c++
 else if (palavra_chave == "AT") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
