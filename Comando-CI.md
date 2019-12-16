@@ -1,26 +1,25 @@
-O comando CI é utilizado para criação de índices de dois tipos. Como este comando possui duas variações, a seguir abordadas com detalhes.
+O comando CI é utilizado para criação de índices de dois tipos. Como este comando possui duas variações, a seguir são abordadas com detalhes.
 
 ## CI A
 O comando CI A é utilizado criação de índice estruturado para a tabela, como árvore de múltiplos caminhos. Neste comando é utilizado uma chave de busca e atualização dos metadados.
 
-### Formato CI A tabela chave
+### Formato CI A
 
-O formato para busca de todos os registros é a seguinte:
+O formato para criação de índice é a seguinte:
 
-> BR N tabela busca
+> CI A tabela chave
 
-tabela = nome da tabela que será feita a busca<br>
-busca = critério que será buscado na tabela 
+tabela = nome da tabela em que será criada um índice<br>
+chave = chave de busca
 
 ## CI H
-O comando BR U é utilizado para realizar a primeira busca, ou seja, ele realiza uma busca até que consiga encontrar o primeiro registro solicitado no critério de busca.
-
+O comando CI H é utilizado criação de índice estruturado para a tabela, como hash. Neste comando é utilizado uma chave de busca e atualização dos metadados.
 
 ### Formato CI H
 
-O formato para buscar o primeiro registro é a seguinte:
+O formato para criação de índice é a seguinte:
 
-> BR U tabela busca
+> CI H tabela chave
 
-tabela = nome da tabela que será feita a busca<br>
-busca = critério que será buscado na tabela
+tabela = nome da tabela em que será criada um índice<br>
+chave = chave de busca
