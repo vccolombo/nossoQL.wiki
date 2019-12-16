@@ -6,3 +6,11 @@ O formato para criação da tabela é a seguinte:
 
 > LT
 
+
+## Código
+
+```c++
+  else if (palavra_chave == "LT") {
+    comando.listarTabelas();
+}
+```
