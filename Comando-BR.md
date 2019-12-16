@@ -24,3 +24,22 @@ O formato para buscar o primeiro registro é a seguinte:
 
 tabela = nome da tabela que será feita a busca<br>
 busca = critério que será buscado na tabela
+
+## Código
+
+```c++
+else if (palavra_chave == "BR") {
+    string modifier = comando.retornaPalavraDeInput(input, ' ');
+    transform(modifier.begin(), modifier.end(), modifier.begin(), ::toupper);
+    string tabela = comando.retornaPalavraDeInput(input, ' ');
+    string busca = comando.retornaPalavraDeInput(input, ';');
+    if (tabela.length() > 0 && modifier.length() > 0 && busca.length() > 0) {
+      tab_ultima_busca = tabela;
+      comando.buscaEmTabela(modifier, tabela, busca);
+      for (int i = 0; i < vet_busca.size(); i++)
+		    cout << vet_busca.at(i) << ' ';
+      cout << "<" << endl;
+    } else
+      cout << "Erro: entrada incompleta." << "\n";
+}
+```
