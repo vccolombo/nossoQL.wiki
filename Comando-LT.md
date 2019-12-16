@@ -8,7 +8,7 @@ O formato para criação da tabela é a seguinte:
 
 
 ## Código
-A inicialização do comando é dado pelo seguinte código:
+A inicialização do comando é dada pelo seguinte código:
 ```c++
 else if (palavra_chave == "LT") {
     comando.listarTabelas();
