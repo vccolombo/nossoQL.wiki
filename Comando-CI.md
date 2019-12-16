@@ -25,7 +25,7 @@ tabela = nome da tabela em que será criada um índice<br>
 chave = chave de busca
 
 ## Código
-
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 else if (palavra_chave == "CI") {
     string modifier = comando.retornaPalavraDeInput(input, ' ');
