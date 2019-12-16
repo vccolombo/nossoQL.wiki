@@ -10,7 +10,7 @@ tabela = nome da tabela em que os registros serão inseridos<br>
 registro = dados a serem inseridos no banco de dados
 
 ## Código
-A inicialização do comando é dado pelo seguinte código:
+A inicialização do comando é dada pelo seguinte código:
 ```c++
 else if (palavra_chave == "IR") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
