@@ -23,3 +23,19 @@ O formato para criação de índice é a seguinte:
 
 tabela = nome da tabela em que será criada um índice<br>
 chave = chave de busca
+
+## Código
+
+```c++
+else if (palavra_chave == "CI") {
+    string modifier = comando.retornaPalavraDeInput(input, ' ');
+    transform(modifier.begin(), modifier.end(), modifier.begin(), ::toupper);
+    string tabela = comando.retornaPalavraDeInput(input, ' ');
+    string chave = comando.retornaPalavraDeInput(input, ' ');
+    if (tabela.length() > 0 && modifier.length() > 0 && chave.length() > 0) {
+      return comando.criaIndice(modifier, tabela, chave);
+    } else {
+      cout << "Erro: entrada incompleta." << "\n";
+    }
+}
+```
