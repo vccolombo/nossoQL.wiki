@@ -10,7 +10,7 @@ O formato para criação da tabela é a seguinte:
 ## Código
 
 ```c++
-  else if (palavra_chave == "LT") {
+else if (palavra_chave == "LT") {
     comando.listarTabelas();
 }
 ```
