@@ -9,7 +9,7 @@ O formato para remoção dos registros da última busca é a seguinte:
 tabela = nome da tabela que será removidos os valores dos registros da última busca<br>
 
 ## Código
-
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 else if (palavra_chave == "RR") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
