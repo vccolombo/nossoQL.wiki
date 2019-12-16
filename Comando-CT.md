@@ -10,7 +10,7 @@ tabela = nome da tabela a ser criada<br>
 campos = lista de especificações dos campos que será composto o arquivo
 
 ## Código
-A chamada do comando é dado pelo seguinte código:
+A inicialização do comando é dado pelo seguinte código:
 ```c++
 if (palavra_chave == "CT") {
     string tabela = comando.retornaPalavraDeInput(input, ' ');
