@@ -7,7 +7,7 @@ O formato encerrar a execução do programa é a seguinte:
 > EB
 
 ## Código
-A inicialização do comando é dado pelo seguinte código:
+A inicialização do comando é dada pelo seguinte código:
 ```c++
 else if (palavra_chave == "EB") {
     cout << "Finalizando a execução... Tenha um ótimo dia." << '\n';
