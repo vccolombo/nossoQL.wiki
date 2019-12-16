@@ -18,5 +18,5 @@ else if (palavra_chave == "RT") {
     } else {
       cout << "Erro: entrada incompleta." << "\n";
     }
-  }
+}
 ```
